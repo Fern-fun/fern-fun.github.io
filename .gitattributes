@@ -1,2 +1,3 @@
 # The browser demo checks its files by hash, so Git must not touch their line endings.
 drop-the-swarm/demo/** -text
+idleworld/play/** -text
